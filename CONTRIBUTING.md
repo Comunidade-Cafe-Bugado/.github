@@ -11,6 +11,16 @@ Para contribuir, você precisa fazer parte do time do projeto. Quem libera a ent
 3. Ative a [verificação em duas etapas](https://github.com/settings/security) na sua conta do GitHub. Ela é obrigatória na organização.
 4. Aceite o convite que chega por e-mail.
 
+### Líderes
+
+| Projeto | Líder |
+|---|---|
+| [codeCafe](https://github.com/Comunidade-Cafe-Bugado/codeCafe) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
+
+Se o projeto ainda não estiver na lista, pergunte no Discord ou no WhatsApp quem está cuidando dele.
+
+### Times
+
 Cada repositório tem o próprio time. Você pode abrir issues, criar branches e enviar pull requests nos projetos dos times em que estiver. Para ajudar em outro projeto, fale com um dos líderes dele.
 
 ## Antes de começar
