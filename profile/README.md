@@ -15,7 +15,7 @@ Aqui, quem está começando pratica em projetos reais, e quem já tem experiênc
 
 | Projeto | O que é | Tecnologias | Código |
 |---|---|---|---|
-| [Site oficial](https://cafebugado.com.br) | A casa da comunidade, com eventos e membros | React, TypeScript, Supabase | [siteOficial](https://github.com/cafebugado/siteOficial) |
+| [Site oficial](https://cafebugado.com.br) | A casa da comunidade, com eventos e membros | React, TypeScript, Supabase | [siteOficial](https://github.com/Comunidade-Cafe-Bugado/siteOficial) |
 | [Eventos](https://eventos.cafebugado.com.br) | Agenda para descobrir eventos de tecnologia | Next.js, MUI | [eventos](https://github.com/cafebugado/eventos) |
 | API de eventos | Regras de negócio da agenda | Python, FastAPI | [eventosBackend](https://github.com/cafebugado/eventosBackend) |
 | [API pública de eventos](https://v3.api.eventoscafebugado.cafebugado.com.br/docs) | Consulta aos eventos, somente leitura | Node.js, NestJS | [backendeventos-public-api](https://github.com/cafebugado/backendeventos-public-api) |
