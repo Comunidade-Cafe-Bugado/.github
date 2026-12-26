@@ -1,0 +1,20 @@
+name: Sugerir uma melhoria
+description: Uma ideia nova ou algo que pode ficar melhor
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: necessidade
+    attributes:
+      label: Qual problema isso resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina a solução?
+    validations:
+      required: true
+  - type: textarea
+    id: extras
+    attributes:
+      label: Exemplos ou referências
