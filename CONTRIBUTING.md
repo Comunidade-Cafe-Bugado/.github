@@ -12,17 +12,26 @@ Issues e pull requests são abertos por quem faz parte da organização no GitHu
 2. Comente na issue que você vai trabalhar nela, para ninguém fazer o mesmo trabalho.
 3. Leia o README do projeto para instalar e rodar na sua máquina.
 
+## Nossas branches
+
+| Branch | Para que serve | Como recebe mudanças |
+|---|---|---|
+| `main` | Produção | Só por pull request da `develop`, com 2 aprovações |
+| `develop` | Desenvolvimento | Por pull request, com 1 aprovação |
+
+Se o repositório ainda não tiver a `develop`, use a `main` no lugar dela.
+
 ## Passo a passo
 
-1. Crie um branch a partir da `main`:
+1. Crie uma branch a partir da `develop`, nunca da `main`:
    ```
-   git switch main
+   git switch develop
    git pull
    git switch -c feat/nome-curto
    ```
 2. Faça commits pequenos, com mensagens que expliquem a mudança. Exemplos: `feat: adiciona filtro por data`, `fix: corrige link do rodapé`.
 3. Teste no seu computador.
-4. Envie o branch e abra um pull request para a `main`.
+4. Envie a branch e abra um pull request para a `develop`.
 5. Responda aos comentários da revisão e resolva as conversas.
 
 ## Cuidados
