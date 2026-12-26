@@ -19,7 +19,7 @@ Aqui, quem está começando pratica em projetos reais, e quem já tem experiênc
 | [Eventos](https://eventos.cafebugado.com.br) | Agenda para descobrir eventos de tecnologia | Next.js, MUI | [eventos](https://github.com/Comunidade-Cafe-Bugado/eventos) |
 | [API de eventos](https://v2.backendeventoscfb.cafebugado.com.br/docs) | Regras de negócio da agenda | Python, FastAPI | [eventosBackend](https://github.com/Comunidade-Cafe-Bugado/eventosBackend) |
 | [API pública de eventos](https://v3.api.eventoscafebugado.cafebugado.com.br/docs) | Consulta aos eventos, somente leitura | Node.js, NestJS | [backendeventos-public-api](https://github.com/cafebugado/backendeventos-public-api) |
-| Painel administrativo | Gestão do site de eventos | Angular | [eventosPainelAdminAngular](https://github.com/cafebugado/eventosPainelAdminAngular) |
+| [Painel administrativo](https://paineladmin.eventos.cafebugado.com.br/admin) | Gestão do site de eventos | Angular | [eventosPainelAdminAngular](https://github.com/Comunidade-Cafe-Bugado/eventosPainelAdminAngular) |
 | [Code Café](https://code.cafebugado.com.br) | IDE no navegador para HTML, CSS, JavaScript e Markdown | React, TypeScript, Vite | [codeCafe](https://github.com/Comunidade-Cafe-Bugado/codeCafe) |
 | DevFlix Café | Plataforma gratuita de cursos em vídeo, com trilhas de estudo | React, TypeScript, Supabase | [plataforma_cursos](https://github.com/cafebugado/plataforma_cursos) |
 | [Bússola Bugada](https://bussola.cafebugado.com.br) | Teste de carreira para quem está começando em tecnologia | TypeScript | [bussola-bugada](https://github.com/cafebugado/bussola-bugada) |
