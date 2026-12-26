@@ -17,6 +17,7 @@ Para contribuir, você precisa fazer parte do time do projeto. Quem libera a ent
 |---|---|
 | [codeCafe](https://github.com/Comunidade-Cafe-Bugado/codeCafe) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [talentosComunidade](https://github.com/Comunidade-Cafe-Bugado/talentosComunidade) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
+| [siteOficial](https://github.com/Comunidade-Cafe-Bugado/siteOficial) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 
 Se o projeto ainda não estiver na lista, pergunte no Discord ou no WhatsApp quem está cuidando dele.
 
