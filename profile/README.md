@@ -22,7 +22,7 @@ Aqui, quem está começando pratica em projetos reais, e quem já tem experiênc
 | [Painel administrativo](https://paineladmin.eventos.cafebugado.com.br/admin) | Gestão do site de eventos | Angular | [eventosPainelAdminAngular](https://github.com/Comunidade-Cafe-Bugado/eventosPainelAdminAngular) |
 | [Code Café](https://code.cafebugado.com.br) | IDE no navegador para HTML, CSS, JavaScript e Markdown | React, TypeScript, Vite | [codeCafe](https://github.com/Comunidade-Cafe-Bugado/codeCafe) |
 | DevFlix Café | Plataforma gratuita de cursos em vídeo, com trilhas de estudo | React, TypeScript, Supabase | [plataforma_cursos](https://github.com/cafebugado/plataforma_cursos) |
-| [Bússola Bugada](https://bussola.cafebugado.com.br) | Teste de carreira para quem está começando em tecnologia | TypeScript | [bussola-bugada](https://github.com/cafebugado/bussola-bugada) |
+| [Bússola Bugada](https://bussola.cafebugado.com.br) | Teste de carreira para quem está começando em tecnologia | TypeScript | [bussola-bugada](https://github.com/Comunidade-Cafe-Bugado/bussola-bugada) |
 | [Talentos](https://talentos.cafebugado.com.br) | Cadastro de membros da comunidade | React, TypeScript, Supabase | [talentosComunidade](https://github.com/Comunidade-Cafe-Bugado/talentosComunidade) |
 
 ## Como participar
