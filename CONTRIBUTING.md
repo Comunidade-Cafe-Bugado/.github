@@ -23,6 +23,7 @@ Para contribuir, você precisa fazer parte do time do projeto. Quem libera a ent
 | [eventosPainelAdminAngular](https://github.com/Comunidade-Cafe-Bugado/eventosPainelAdminAngular) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [backendeventos-public-api](https://github.com/Comunidade-Cafe-Bugado/backendeventos-public-api) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [bussola-bugada](https://github.com/Comunidade-Cafe-Bugado/bussola-bugada) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
+| [plataforma_cursos](https://github.com/Comunidade-Cafe-Bugado/plataforma_cursos) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 
 Se o projeto ainda não estiver na lista, pergunte no Discord ou no WhatsApp quem está cuidando dele.
 
