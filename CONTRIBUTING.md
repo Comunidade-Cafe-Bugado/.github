@@ -19,7 +19,7 @@ Para contribuir, você precisa fazer parte do time do projeto. Quem libera a ent
 | [talentosComunidade](https://github.com/Comunidade-Cafe-Bugado/talentosComunidade) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [siteOficial](https://github.com/Comunidade-Cafe-Bugado/siteOficial) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [eventos](https://github.com/Comunidade-Cafe-Bugado/eventos) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
-| [eventosBackend](https://github.com/Comunidade-Cafe-Bugado/eventosBackend) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
+| [eventosBackend](https://github.com/Comunidade-Cafe-Bugado/eventosBackend) | Julia Krisnarane ([@krisnarane](https://github.com/krisnarane)) |
 | [eventosPainelAdminAngular](https://github.com/Comunidade-Cafe-Bugado/eventosPainelAdminAngular) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [backendeventos-public-api](https://github.com/Comunidade-Cafe-Bugado/backendeventos-public-api) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
 | [bussola-bugada](https://github.com/Comunidade-Cafe-Bugado/bussola-bugada) | Dario Reis ([@darioreisjr](https://github.com/darioreisjr)) |
